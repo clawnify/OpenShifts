@@ -17,6 +17,8 @@ shows that record to the team on the same page as the rota.
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenShifts)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/employee-scheduling?utm_source=github&utm_medium=readme&utm_campaign=OpenShifts): working internal apps you add to your workspace and adapt to your business.
+
 ## See it in action
 
 Conceptual UI illustrations of the app's main capabilities, with fictional
