@@ -16,7 +16,7 @@ export function Toolbar({ title, subtitle, actions, view }: { title: string; sub
     <div className="border-b border-border">
       <div className="flex min-h-[39px] flex-wrap items-center justify-between gap-3 px-4 py-1">
         <div className="flex min-w-0 items-baseline gap-2">
-          <h1 className="text-sm font-semibold leading-tight">{title}</h1>
+          <h1 className="max-w-full shrink-0 truncate text-sm font-semibold leading-tight">{title}</h1>
           {subtitle && <p className="truncate text-[0.8125rem] text-muted">{subtitle}</p>}
         </div>
         {actions && <div className="flex shrink-0 flex-wrap items-center gap-2">{actions}</div>}
