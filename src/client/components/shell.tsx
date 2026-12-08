@@ -14,10 +14,10 @@ import { cn } from "@/lib/utils";
 export function Toolbar({ title, subtitle, actions, view }: { title: string; subtitle?: string; actions?: ReactNode; view?: ReactNode }) {
   return (
     <div className="border-b border-border">
-      <div className="flex min-h-14 flex-wrap items-center justify-between gap-3 px-6 py-3">
-        <div className="min-w-0">
-          <h1 className="text-[1.375rem] font-semibold leading-tight tracking-[-0.01em]">{title}</h1>
-          {subtitle && <p className="mt-0.5 text-sm text-muted">{subtitle}</p>}
+      <div className="flex min-h-[39px] flex-wrap items-center justify-between gap-3 px-4 py-1">
+        <div className="flex min-w-0 items-baseline gap-2">
+          <h1 className="max-w-full shrink-0 truncate text-sm font-semibold leading-tight">{title}</h1>
+          {subtitle && <p className="truncate text-[0.8125rem] text-muted">{subtitle}</p>}
         </div>
         {actions && <div className="flex shrink-0 flex-wrap items-center gap-2">{actions}</div>}
       </div>
